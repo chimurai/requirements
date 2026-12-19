@@ -54,7 +54,7 @@
     "binary-version": "^7.1.0",
     "chalk": "^6.0.0",
     "log-symbols": "7.0.1",
-    "semver": "^7.5.2",
+    "semver": "^7.8.6",
     "table": "^6.7.2",
     "yargs": "^18.0.0"
   },
